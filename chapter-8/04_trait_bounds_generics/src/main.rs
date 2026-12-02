@@ -42,7 +42,8 @@ impl Summarizable for Tweet {
 // Equivalent to the previous 'impl Trait' example, but using explicit Generic syntax.
 // This is useful if you need to refer to type 'T' multiple times (e.g., in return types).
 pub fn notify_generic<T: Summarizable>(item: &T) { 
-    println!("Breaking news (generic)! {}", item.summary());
+    let _ = item;
+    println!("Breaking news (generic)! item processed (details redacted)");
 }
 
 // Can also use the 'where' clause for more complex bounds.
