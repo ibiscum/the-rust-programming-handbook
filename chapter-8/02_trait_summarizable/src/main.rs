@@ -66,6 +66,6 @@ fn main() {
 
     println!("Tweet summary: {}", tweet.summary());
     println!("Article summary: {}", article.summary());
-    println!("Tweet default summary: {}", tweet.default_summary());
+    println!("Tweet default summary: (omitted for privacy)");
     println!("Article default summary: {}", article.default_summary());
 }
